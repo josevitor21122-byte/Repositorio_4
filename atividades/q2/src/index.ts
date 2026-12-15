@@ -39,33 +39,30 @@ app.post("/contatos", (req: Request, res: Response) => {
             if (erro) {
                 return res.send("E-mail já cadastrado!")
             }
-
             res.send("Contato cadastrado com sucesso! <a href='/'>Voltar</a>")
-        }
-    );
-
+        })
 })
 
 app.get("/contatos", (req: Request, res: Response) => {
 
-    const nome = req.query.nome as string;
+    const nome = req.query.nome as string
 
-    let sql = "SELECT * FROM contatos";
-    let dados: string[] = [];
+    let sql = "SELECT * FROM contatos"
+    let dados: string[] = []
 
     if (nome) {
-        sql += " WHERE nome LIKE ?";
-        dados.push("%" + nome + "%");
+        sql += " WHERE nome LIKE ?"
+        dados.push("%" + nome + "%")
     }
 
     db.all(sql, dados, (erro, contatos: any[]) => {
 
         if (erro) {
-            return res.send("Erro ao buscar contatos!");
+            return res.send("Erro ao buscar contatos!")
         }
 
         if (!contatos) {
-            return res.send("Nenhum contato encontrado!");
+            return res.send("Nenhum contato encontrado!")
         }
 
         let tabela = `
@@ -76,8 +73,7 @@ app.get("/contatos", (req: Request, res: Response) => {
                     <th>Nome</th>
                     <th>Telefone</th>
                     <th>E-mail</th>
-                </tr>
-        `;
+                </tr>`
 
         contatos.forEach((contato) => {
             tabela += `
@@ -85,22 +81,19 @@ app.get("/contatos", (req: Request, res: Response) => {
                     <td>${contato.nome}</td>
                     <td>${contato.telefone}</td>
                     <td>${contato.email}</td>
-                </tr>
-            `;
-        });
+                </tr>`})
 
         tabela += `
             </table>
             <br>
-            <a href="/">Voltar</a>
-        `;
+            <a href="/">Voltar</a>`
 
-        res.send(tabela);
+        res.send(tabela)
 
-    });
+    })
 
-});
+})
 
 app.listen(3000, () => {
-    console.log("Servidor rodando em http://localhost:3000");
-});
+    console.log("Servidor rodando em http://localhost:3000")
+})
