@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contatos</title>
+</head>
+
+<body>
+
+    <h1>Agenda de Contatos</h1>
+
+    <h2>Cadastrar Contato</h2>
+
+    <form action="/contatos" method="POST">
+
+        <label>Nome:</label>
+        <input type="text" name="nome" required>
+
+        <br><br>
+
+        <label>Telefone:</label>
+        <input type="text" name="telefone" required>
+
+        <br><br>
+
+        <label>E-mail:</label>
+        <input type="email" name="email" required>
+
+        <br><br>
+
+        <button type="submit">Cadastrar Contato</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Buscar Contato</h2>
+
+    <form action="/contatos" method="GET">
+
+        <label>Digite o nome:</label>
+        <input type="text" name="nome" placeholder="Buscar por nome">
+
+        <button type="submit">Buscar</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Contatos Cadastrados</h2>
+
+    <a href="/contatos">Visualizar todos os contatos</a>
+
+</body>
+
+</html>
