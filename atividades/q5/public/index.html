@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Tarefas</title>
+</head>
+<body>
+
+    <h1>Sistema de Tarefas</h1>
+
+    <hr>
+
+    <h2>Cadastrar Tarefa</h2>
+
+    <form action="/tarefas" method="POST">
+
+        <label>Título:</label>
+        <input type="text" name="titulo" required>
+
+        <br><br>
+
+        <label>Descrição:</label>
+        <input type="text" name="descricao">
+
+        <br><br>
+
+        <label>Data limite:</label>
+        <input type="date" name="data_limite">
+
+        <br><br>
+
+        <button type="submit">Cadastrar Tarefa</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Consultar Tarefas</h2>
+
+    <a href="/tarefas">Listar todas as tarefas</a>
+
+    <br><br>
+
+    <a href="/tarefas?status=Pendente">Listar tarefas pendentes</a>
+
+    <br><br>
+
+    <a href="/tarefas?status=Concluída">Listar tarefas concluídas</a>
+
+</body>
+</html>

@@ -158,6 +158,5 @@ app.get('/medias', (req: Request, res: Response) => {
 })
 
 app.listen(PORT, () => {
-    console.log('Sistema de Cadastro de Alunos iniciado!')
     console.log(`Acesse: http://localhost:${PORT}`)
 })

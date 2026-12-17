@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Produtos</title>
+</head>
+
+<body>
+
+    <h1>Cadastro de Produtos</h1>
+
+    <hr>
+
+    <h2>Cadastrar Produto</h2>
+
+    <form action="/produtos" method="POST">
+
+        <label>Nome:</label>
+        <input type="text" name="nome" required>
+
+        <br><br>
+
+        <label>Descrição:</label>
+        <input type="text" name="descricao">
+
+        <br><br>
+
+        <label>Preço:</label>
+        <input type="number" name="preco" min="0" step="0.01" required>
+
+        <br><br>
+
+        <label>Quantidade em estoque:</label>
+        <input type="number" name="quantidade" min="0" required>
+
+        <br><br>
+
+        <label>Categoria:</label>
+
+        <select name="categoria" required>
+
+            <option value="">Selecione uma categoria</option>
+            <option value="Computadores">Computadores</option>
+            <option value="Periféricos">Periféricos</option>
+            <option value="Acessórios">Acessórios</option>
+            <option value="Armazenamento">Armazenamento</option>
+
+        </select>
+
+        <br><br>
+
+        <button type="submit">Cadastrar Produto</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Consultar Produtos</h2>
+
+    <a href="/produtos">Listar produtos cadastrados</a>
+
+</body>
+
+</html>
