@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Alunos e Notas</title>
+</head>
+<body>
+
+    <h1>Cadastro de Alunos e Notas</h1>
+
+    <hr>
+
+    <h2>Cadastrar Aluno</h2>
+
+    <form action="/alunos" method="POST">
+
+        <label>Nome:</label>
+        <input type="text" name="nome" required>
+
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <br><br>
+
+        <button type="submit">Cadastrar Aluno</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Registrar Nota</h2>
+
+    <form action="/notas" method="POST">
+
+        <label>ID do Aluno:</label>
+        <input type="number" name="aluno_id" required>
+
+        <br><br>
+
+        <label>Disciplina:</label>
+        <input type="text" name="disciplina" required>
+
+        <br><br>
+
+        <label>Nota:</label>
+        <input type="number" name="nota" min="0" max="10" step="0.1" required>
+
+        <br><br>
+
+        <button type="submit">Registrar Nota</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Consultar Alunos</h2>
+
+    <form action="/alunos" method="GET">
+        <button type="submit">Listar Alunos</button>
+    </form>
+
+    <h2>Consultar Notas</h2>
+
+    <form action="/notas" method="GET">
+        <button type="submit">Listar Notas</button>
+    </form>
+
+    <h2>Consultar Médias</h2>
+
+    <form action="/medias" method="GET">
+        <button type="submit">Calcular Médias</button>
+    </form>
+
+</body>
+</html>

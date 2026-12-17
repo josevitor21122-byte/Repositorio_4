@@ -8,7 +8,6 @@ const PORT = 3000;
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-// Interface do produto
 interface Produto {
     id: number;
     nome: string;
