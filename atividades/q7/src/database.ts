@@ -21,10 +21,9 @@ if (quantidade.total === 0) {
         VALUES (?, ?, ?, ?)`)
 
     inserir.run("João Silva", "2026001", "joao@email.com", "Informática")
-    inserir.run("Maria Santos", "2026002", "maria@email.com", "Administração")
+    inserir.run("Maria Santos", "2026002", "maria@email.com", "Administração");
     inserir.run("Pedro Souza", "2026003", "pedro@email.com", "Informática")
     inserir.run("Ana Oliveira", "2026004", "ana@email.com", "Edificações")
-    inserir.run("Lucas Costa", "2026005", "lucas@email.com", "Agropecuária")
+    inserir.run("Lucas Costa", "2026005", "lucas@email.com", "Agropecuária");
 }
-
 export default banco

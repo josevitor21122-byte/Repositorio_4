@@ -1,5 +1,5 @@
 import banco from "./database";
-import { Aluno } from "./aluno";
+import { Aluno } from "./Aluno";
 
 export class AlunoRepository {
 

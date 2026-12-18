@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca Escolar</title>
+</head>
+
+<body>
+
+    <h1>Biblioteca Escolar</h1>
+
+    <h2>Livros cadastrados</h2>
+
+    <a href="/livros/novo">
+        <button>Cadastrar Livro</button>
+    </a>
+
+    <br><br>
+
+    <form action="/livros" method="GET">
+
+        <input
+            type="text"
+            name="busca"
+            placeholder="Pesquisar por título ou autor"
+            value="{{busca}}"
+        >
+
+        <button type="submit">Pesquisar</button>
+
+        <a href="/livros">Limpar pesquisa</a>
+
+    </form>
+
+    {{mensagem}}
+
+    <br>
+
+    <table border="1">
+
+        <tr>
+            <th>ID</th>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Editora</th>
+            <th>Ano</th>
+            <th>Categoria</th>
+            <th>Ações</th>
+        </tr>
+
+        {{livros}}
+
+    </table>
+
+</body>
+
+</html>

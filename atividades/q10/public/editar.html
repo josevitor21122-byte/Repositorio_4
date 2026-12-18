@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Livro</title>
+</head>
+
+<body>
+
+    <h1>Editar Livro</h1>
+
+    <form action="/livros/atualizar" method="POST">
+
+        <input type="hidden" name="id" value="{{id}}">
+
+        <label>Título:</label>
+        <input type="text" name="titulo" value="{{titulo}}" required>
+
+        <br><br>
+
+        <label>Autor:</label>
+        <input type="text" name="autor" value="{{autor}}" required>
+
+        <br><br>
+
+        <label>Editora:</label>
+        <input type="text" name="editora" value="{{editora}}" required>
+
+        <br><br>
+
+        <label>Ano:</label>
+        <input type="number" name="ano" value="{{ano}}" min="1" step="1" required>
+
+        <br><br>
+
+        <label>Categoria:</label>
+        <input type="text" name="categoria" value="{{categoria}}" required>
+
+        <br><br>
+
+        <button type="submit">Salvar Alterações</button>
+
+    </form>
+
+    <br>
+
+    <a href="/livros">Voltar</a>
+
+</body>
+
+</html>
